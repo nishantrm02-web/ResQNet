@@ -51,9 +51,7 @@ ResQNet is an offline-first Progressive Web App (PWA) for multi-disaster emergen
 bash
 npm install
 npm run dev
-Use code with caution.
-• Volunteer PIN: [Add your 4-digit Volunteer PIN here]
-• Manager PIN: [Add your 4-digit Manager PIN here]
+
 
 👥 Team & Contributors
 
@@ -61,10 +59,10 @@ Built during TakeOff To Tech by:
 
 Team Member	GitHub
 Nishant Rajendra Makude
-	@nishantrm02-web
+	https://github.com/nishantrm02-web
 Jodeep Madamanchi
-	@JodeepMadamanchi
+	https://github.com/JodeepMadamanchi
 Lavanya N
-	@Lavanya-1610
+	https://github.com/Lavanya-1610
 Maruthi G
 	—
