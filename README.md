@@ -3,10 +3,10 @@
 Built during TakeOff To Tech by:
 
 Team Member	GitHub:
-Jodeep Madamanchi
-	@JodeepMadamanchi
 Nishant Rajendra Makude
 	@nishantrm02-web
+Jodeep Madamanchi
+	@JodeepMadamanchi
 Lavanya N 
  @Lavanya-1610
 Maruthi G
