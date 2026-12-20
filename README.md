@@ -29,6 +29,12 @@ Maruthi G
 - **Voice Recording & Auto-Form Fill:** Records emergency audio, transcribes speech to text, and auto-fills form fields for quick manual review before sending.
 - **Audio Playback & GPS:** Attaches playable voice clips to every report alongside one-tap **GPS coordinates**, people affected, landmarks, and 4 urgency levels (**Low**, **Medium**, **High**, **Critical**).
 
+### 3. One-Click Emergency Email Alerts
+
+- **Instant Dispatch:** Allows users to trigger pre-formatted emergency alert emails to designated responders or authorities with a single click, eliminating critical delays during emergencies.
+- **Automated Context & Location:** Automatically embeds essential incident details and user location data into the email payload so rescue teams receive actionable information immediately.
+- **Zero-Friction UI:** Designed with an accessible, high-visibility trigger built for high-stress, time-sensitive situations.
+
 ### 3. Offline Safety Guide & Indian Helplines
 - **Survival Guidance:** Built-in offline disaster safety steps translated across all 5 languages.
 - **Tap-to-Call Official Indian Helplines:** Direct `tel:` links for **112** (National Emergency), **108** (Ambulance), **1078** (NDMA), **1070** (State Control Room), **1077** (District Emergency), **101** (Fire), and **9711077372 / 011-24363260** (NDRF).
