@@ -1,6 +1,6 @@
 👥 Team & Contributors
 
-Built during [Hackathon Name] by:
+Built during TakeOff To Tech by:
 
 Team Member	GitHub:
 Jodeep Madamanchi
